@@ -1,3 +1,21 @@
+## 2.0.4 (2026-12-02)
+
+### Dependency updates
+
+- update dependency org.mockito:mockito-core to v5.25.0 (#43) ([e2f97](https://github.com/tomasbjerre/java-method-invocation-builder/commit/e2f973edb99561b) renovate[bot])  
+- update dependency gradle to v9.9.3 (#42) ([6ea64](https://github.com/tomasbjerre/java-method-invocation-builder/commit/6ea64133e741c0e) renovate[bot])  
+- update dependency maven to v3.10.2 (#41) ([52697](https://github.com/tomasbjerre/java-method-invocation-builder/commit/5269788ce8625df) renovate[bot])  
+- update dependency gradle to v9.9.2 (#40) ([666eb](https://github.com/tomasbjerre/java-method-invocation-builder/commit/666eb9276336465) renovate[bot])  
+- update dependency maven to v3.10.1 (#39) ([09bc4](https://github.com/tomasbjerre/java-method-invocation-builder/commit/09bc45d4d0a435a) renovate[bot])  
+- update dependency org.codehaus.mojo:build-helper-maven-plugin to v3.8.0 (#38) ([5c170](https://github.com/tomasbjerre/java-method-invocation-builder/commit/5c1708d0a9f076b) renovate[bot])  
+- update dependency gradle to v9.9.1 (#37) ([98c44](https://github.com/tomasbjerre/java-method-invocation-builder/commit/98c447ce842a337) renovate[bot])  
+- update dependency gradle to v9.9.0 (#36) ([97f3a](https://github.com/tomasbjerre/java-method-invocation-builder/commit/97f3acf886308ad) renovate[bot])  
+- update dependency se.bjurr.jmib:java-method-invocation-builder-annotations to v1.5.3 (#35) ([4dbf2](https://github.com/tomasbjerre/java-method-invocation-builder/commit/4dbf2e136f22036) renovate[bot])  
+- update dependency se.bjurr.jmib:java-method-invocation-builder-annotations to v1.5.3 (#34) ([813c0](https://github.com/tomasbjerre/java-method-invocation-builder/commit/813c0059bd6de95) renovate[bot])  
+- update dependency se.bjurr.jmib:java-method-invocation-builder to v2.0.3 (#33) ([7dd2b](https://github.com/tomasbjerre/java-method-invocation-builder/commit/7dd2b9a85c868c3) renovate[bot])  
+- update dependency se.bjurr.jmib:java-method-invocation-builder to v2.0.3 (#32) ([6536d](https://github.com/tomasbjerre/java-method-invocation-builder/commit/6536dd8a1c89179) renovate[bot])  
+- update plugin se.bjurr.gradle.bundle-jar to v2.4.5 (#31) ([3aaa1](https://github.com/tomasbjerre/java-method-invocation-builder/commit/3aaa15961afcb12) renovate[bot])  
+- update plugin se.bjurr.gradle.update-versions to v3.0.4 (#30) ([d5433](https://github.com/tomasbjerre/java-method-invocation-builder/commit/d54334ccedfb180) renovate[bot])  
 ## 2.0.3 (2026-10-27)
 
 ### Dependency updates
