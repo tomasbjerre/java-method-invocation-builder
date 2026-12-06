@@ -16,7 +16,7 @@ repositories {
 }
 
 dependencies {
- compileOnly 'se.bjurr.jmib:java-method-invocation-builder-annotations:1.5.3'
+ compileOnly 'se.bjurr.jmib:java-method-invocation-builder-annotations:1.5.4'
  annotationProcessor 'se.bjurr.jmib:java-method-invocation-builder:2.0.4'
 }
 
