@@ -12,7 +12,7 @@
 
 	<properties>
 		<jmib-annotations.version>1.5.3</jmib-annotations.version>
-		<jmib.version>2.0.3</jmib.version>
+		<jmib.version>2.0.4</jmib.version>
 	</properties>
 
 	<build>
