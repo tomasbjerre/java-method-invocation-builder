@@ -1,3 +1,15 @@
+## 2.0.5 (2026-12-13)
+
+### Dependency updates
+
+- update dependency maven to v3.10.3 (#52) ([ae98c](https://github.com/tomasbjerre/java-method-invocation-builder/commit/ae98c4ddf39029e) renovate[bot])  
+- update dependency se.bjurr.jmib:java-method-invocation-builder-annotations to v1.5.4 (#50) ([c5331](https://github.com/tomasbjerre/java-method-invocation-builder/commit/c5331c068bc2aaf) renovate[bot])  
+- update dependency gradle to v9.9.4 (#51) ([cc676](https://github.com/tomasbjerre/java-method-invocation-builder/commit/cc6767f259be914) renovate[bot])  
+- update dependency se.bjurr.jmib:java-method-invocation-builder-annotations to v1.5.4 (#49) ([5eb20](https://github.com/tomasbjerre/java-method-invocation-builder/commit/5eb20e8d5dcecfb) renovate[bot])  
+- update dependency se.bjurr.jmib:java-method-invocation-builder to v2.0.4 (#48) ([5fa33](https://github.com/tomasbjerre/java-method-invocation-builder/commit/5fa3323af2cd18f) renovate[bot])  
+- update dependency se.bjurr.jmib:java-method-invocation-builder to v2.0.4 (#47) ([09620](https://github.com/tomasbjerre/java-method-invocation-builder/commit/09620ef5a5d6e07) renovate[bot])  
+- update dependency org.codehaus.mojo:build-helper-maven-plugin to v3.9.0 (#46) ([3409e](https://github.com/tomasbjerre/java-method-invocation-builder/commit/3409ea363ab6e2c) renovate[bot])  
+- update plugin se.bjurr.gradle.update-versions to v3.0.5 (#44) ([1bb64](https://github.com/tomasbjerre/java-method-invocation-builder/commit/1bb6421c2eb5c42) renovate[bot])  
 ## 2.0.4 (2026-12-02)
 
 ### Dependency updates
